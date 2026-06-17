@@ -1,0 +1,4 @@
+split,sample_count,share_percent
+train,123340,70.000000
+validation,26431,15.000568
+test,26429,14.999432

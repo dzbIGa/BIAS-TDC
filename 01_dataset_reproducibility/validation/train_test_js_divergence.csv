@@ -1,0 +1,61 @@
+class_label,feature,levels,jensen_shannon_divergence_bits
+Benign,packet_size_bytes,200|540|800,0.00002792
+Benign,transmission_interval_s,0.05|0.50|0.90,0.00003402
+Benign,byte_rate_bps,150|750|900,0.00000375
+Benign,connection_duration_s,10|50|100,0.00001482
+Benign,packet_count,100|300|470,0.00004856
+Benign,latency_s,0.01|0.05|0.10,0.00007078
+DoS,packet_size_bytes,200|540|800,0.00027463
+DoS,transmission_interval_s,0.05|0.50|0.90,0.00020171
+DoS,byte_rate_bps,150|750|900,0.00008912
+DoS,connection_duration_s,10|50|100,0.00000326
+DoS,packet_count,100|300|470,0.00113221
+DoS,latency_s,0.01|0.05|0.10,0.00053103
+DDoS,packet_size_bytes,200|540|800,0.00015308
+DDoS,transmission_interval_s,0.05|0.50|0.90,0.00016557
+DDoS,byte_rate_bps,150|750|900,0.00010223
+DDoS,connection_duration_s,10|50|100,0.00075216
+DDoS,packet_count,100|300|470,0.00005339
+DDoS,latency_s,0.01|0.05|0.10,0.00118301
+Reconnaissance,packet_size_bytes,200|540|800,0.00010857
+Reconnaissance,transmission_interval_s,0.05|0.50|0.90,0.00027111
+Reconnaissance,byte_rate_bps,150|750|900,0.00036269
+Reconnaissance,connection_duration_s,10|50|100,0.00008625
+Reconnaissance,packet_count,100|300|470,0.00020414
+Reconnaissance,latency_s,0.01|0.05|0.10,0.00013270
+Spoofing,packet_size_bytes,200|540|800,0.00025677
+Spoofing,transmission_interval_s,0.05|0.50|0.90,0.00037056
+Spoofing,byte_rate_bps,150|750|900,0.00002588
+Spoofing,connection_duration_s,10|50|100,0.00042525
+Spoofing,packet_count,100|300|470,0.00114452
+Spoofing,latency_s,0.01|0.05|0.10,0.00023269
+MitM,packet_size_bytes,200|540|800,0.00089251
+MitM,transmission_interval_s,0.05|0.50|0.90,0.00112385
+MitM,byte_rate_bps,150|750|900,0.00006371
+MitM,connection_duration_s,10|50|100,0.00030277
+MitM,packet_count,100|300|470,0.00069971
+MitM,latency_s,0.01|0.05|0.10,0.00127997
+Injection,packet_size_bytes,200|540|800,0.00027746
+Injection,transmission_interval_s,0.05|0.50|0.90,0.00033088
+Injection,byte_rate_bps,150|750|900,0.00083098
+Injection,connection_duration_s,10|50|100,0.00007116
+Injection,packet_count,100|300|470,0.00074724
+Injection,latency_s,0.01|0.05|0.10,0.00045589
+Unauthorized access,packet_size_bytes,200|540|800,0.00123835
+Unauthorized access,transmission_interval_s,0.05|0.50|0.90,0.00005336
+Unauthorized access,byte_rate_bps,150|750|900,0.00086116
+Unauthorized access,connection_duration_s,10|50|100,0.00001864
+Unauthorized access,packet_count,100|300|470,0.00123250
+Unauthorized access,latency_s,0.01|0.05|0.10,0.00008089
+Data exfiltration,packet_size_bytes,200|540|800,0.00008778
+Data exfiltration,transmission_interval_s,0.05|0.50|0.90,0.00017697
+Data exfiltration,byte_rate_bps,150|750|900,0.00048133
+Data exfiltration,connection_duration_s,10|50|100,0.00011034
+Data exfiltration,packet_count,100|300|470,0.00009647
+Data exfiltration,latency_s,0.01|0.05|0.10,0.00016039
+Botnet and malware activity,packet_size_bytes,200|540|800,0.00031836
+Botnet and malware activity,transmission_interval_s,0.05|0.50|0.90,0.00059656
+Botnet and malware activity,byte_rate_bps,150|750|900,0.00011287
+Botnet and malware activity,connection_duration_s,10|50|100,0.00000811
+Botnet and malware activity,packet_count,100|300|470,0.00017960
+Botnet and malware activity,latency_s,0.01|0.05|0.10,0.00030353

@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "title": "BIAS+TDC Complete Reproducibility Package for IoT/IIoT Threat Detection",
+    "upload_type": "dataset",
+    "description": "Complete 176,200-record synthetic IoT/IIoT dataset split into two sub-25-MB CSV files, deterministic generation and validation code, repeated-run analyses, baseline comparisons, PBFT blockchain benchmarks, inference benchmarks, manuscript tables and checksums.",
+    "creators": [
+      {
+        "name": "Wu, Wei",
+        "affiliation": "School of Internet of Things Engineering, Wuxi Institute of Technology"
+      }
+    ],
+    "version": "2.1.0",
+    "license": "cc-by-4.0",
+    "keywords": [
+      "Internet of Things",
+      "Industrial Internet of Things",
+      "intrusion detection",
+      "synthetic dataset",
+      "bio-inspired optimization",
+      "blockchain",
+      "reproducibility",
+      "federated security"
+    ],
+    "related_identifiers": [],
+    "notes": "The original executable author training code was unavailable. The repeated-run BIAS/TDC implementation is explicitly identified as a reconstructed reproducible reference implementation. Add the published manuscript DOI as a related identifier after acceptance."
+  }
+}

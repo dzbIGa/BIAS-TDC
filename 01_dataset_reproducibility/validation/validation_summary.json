@@ -1,0 +1,22 @@
+{
+  "dataset_rows": 176200,
+  "expected_rows": 176200,
+  "exact_class_counts": true,
+  "missing_cells": 0,
+  "duplicate_sample_ids": 0,
+  "invalid_protocol_one_hot_rows": 0,
+  "udp_rows_with_tcp_flags": 0,
+  "invalid_bounded_feature_rows": 0,
+  "split_counts": {
+    "train": 123340,
+    "validation": 26431,
+    "test": 26429
+  },
+  "max_abs_standardized_mean_difference": 0.10383769816390034,
+  "median_abs_standardized_mean_difference": 0.020495065519491044,
+  "max_jensen_shannon_divergence_bits": 0.0012799738334204405,
+  "median_jensen_shannon_divergence_bits": 0.00020292324403639443,
+  "mean_relative_bytes_per_packet_consistency_error": 4.136103696408852e-10,
+  "mean_relative_packets_per_second_deviation": 0.04001646780177667,
+  "validation_pass": true
+}

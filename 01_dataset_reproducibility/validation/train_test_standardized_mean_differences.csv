@@ -1,0 +1,171 @@
+class_label,feature,train_mean,test_mean,standardized_mean_difference
+Benign,packet_size_bytes,520.739364,518.112373,0.012346
+Benign,transmission_interval_s,0.511435,0.507689,0.013227
+Benign,byte_rate_bps,567.340611,568.681223,-0.004275
+Benign,connection_duration_s,52.445290,52.681805,-0.007391
+Benign,packet_count,273.923768,276.068705,-0.016407
+Benign,latency_s,0.033153,0.032836,0.010984
+Benign,inbound_outbound_ratio,1.074931,1.073258,0.003951
+Benign,mean_interarrival_ms,518.508786,514.283010,0.013947
+Benign,std_interarrival_ms,202.325472,201.774286,0.003455
+Benign,flow_bytes,154752.867885,155176.093217,-0.004028
+Benign,packets_per_second,10.279077,10.387770,-0.008941
+Benign,bytes_per_packet,565.098525,563.061198,0.008261
+Benign,failed_auth_count,0.152065,0.149869,0.005652
+Benign,unique_dst_count,2.795958,2.803552,-0.005636
+Benign,payload_entropy,4.923166,4.933450,-0.007263
+Benign,retransmission_rate,0.062326,0.063371,-0.019219
+Benign,connection_state_score,0.762082,0.762153,-0.000559
+DoS,packet_size_bytes,393.565217,393.294686,0.001195
+DoS,transmission_interval_s,0.177567,0.181449,-0.016242
+DoS,byte_rate_bps,775.403727,778.550725,-0.014731
+DoS,connection_duration_s,68.917184,68.811594,0.003136
+DoS,packet_count,376.693582,378.367150,-0.013952
+DoS,latency_s,0.061342,0.060029,0.037765
+DoS,inbound_outbound_ratio,2.059743,2.016597,0.055048
+DoS,mean_interarrival_ms,178.804572,181.111080,-0.009511
+DoS,std_interarrival_ms,69.244078,72.751924,-0.031520
+DoS,flow_bytes,161253.819669,162852.054106,-0.014005
+DoS,packets_per_second,10.292655,10.479580,-0.014323
+DoS,bytes_per_packet,427.252827,426.507659,0.002924
+DoS,failed_auth_count,0.803520,0.822222,-0.020703
+DoS,unique_dst_count,4.965010,5.085990,-0.059337
+DoS,payload_entropy,4.694866,4.691658,0.001944
+DoS,retransmission_rate,0.278455,0.280089,-0.013125
+DoS,connection_state_score,0.434365,0.426730,0.046372
+DDoS,packet_size_bytes,345.366972,349.103314,-0.017575
+DDoS,transmission_interval_s,0.127742,0.130750,-0.015019
+DDoS,byte_rate_bps,825.594245,825.292398,0.001865
+DDoS,connection_duration_s,75.767306,77.534113,-0.056366
+DDoS,packet_count,408.567556,410.214425,-0.016174
+DDoS,latency_s,0.067717,0.070175,-0.073188
+DDoS,inbound_outbound_ratio,2.544692,2.491721,0.051971
+DDoS,mean_interarrival_ms,130.096489,132.048151,-0.009461
+DDoS,std_interarrival_ms,50.290268,51.833526,-0.016944
+DDoS,flow_bytes,153165.567139,155614.366472,-0.022822
+DDoS,packets_per_second,9.120197,8.720801,0.035486
+DDoS,bytes_per_packet,375.354891,379.940710,-0.019091
+DDoS,failed_auth_count,0.503128,0.487329,0.022755
+DDoS,unique_dst_count,13.981651,13.908382,0.020447
+DDoS,payload_entropy,4.325693,4.309789,0.009425
+DDoS,retransmission_rate,0.324537,0.329561,-0.037453
+DDoS,connection_state_score,0.377285,0.380538,-0.020007
+Reconnaissance,packet_size_bytes,296.441176,300.588235,-0.023329
+Reconnaissance,transmission_interval_s,0.316723,0.305931,0.037478
+Reconnaissance,byte_rate_bps,431.123950,421.176471,0.031412
+Reconnaissance,connection_duration_s,33.195378,32.656863,0.018544
+Reconnaissance,packet_count,218.529412,215.186275,0.026416
+Reconnaissance,latency_s,0.041225,0.041549,-0.010623
+Reconnaissance,inbound_outbound_ratio,0.688331,0.686204,0.007981
+Reconnaissance,mean_interarrival_ms,321.547366,314.104305,0.024502
+Reconnaissance,std_interarrival_ms,124.688693,124.940235,-0.001770
+Reconnaissance,flow_bytes,70421.331723,70461.495098,-0.000612
+Reconnaissance,packets_per_second,13.743795,13.591580,0.011735
+Reconnaissance,bytes_per_packet,321.726622,327.940355,-0.030471
+Reconnaissance,failed_auth_count,2.209244,2.177451,0.021381
+Reconnaissance,unique_dst_count,19.029622,18.982353,0.011325
+Reconnaissance,payload_entropy,3.675004,3.695428,-0.012303
+Reconnaissance,retransmission_rate,0.219050,0.222830,-0.033281
+Reconnaissance,connection_state_score,0.287955,0.289442,-0.009366
+Spoofing,packet_size_bytes,453.830228,462.434783,-0.037574
+Spoofing,transmission_interval_s,0.420901,0.434686,-0.044265
+Spoofing,byte_rate_bps,565.124224,566.521739,-0.004437
+Spoofing,connection_duration_s,40.064182,40.995169,-0.029451
+Spoofing,packet_count,245.685300,248.125604,-0.018739
+Spoofing,latency_s,0.050085,0.048937,0.034523
+Spoofing,inbound_outbound_ratio,1.374824,1.368201,0.012192
+Spoofing,mean_interarrival_ms,426.847037,440.095293,-0.040564
+Spoofing,std_interarrival_ms,166.086692,175.695867,-0.059492
+Spoofing,flow_bytes,121024.577226,123454.079227,-0.025102
+Spoofing,packets_per_second,13.135307,13.070451,0.004862
+Spoofing,bytes_per_packet,491.379186,501.442752,-0.038481
+Spoofing,failed_auth_count,0.979503,0.932367,0.048202
+Spoofing,unique_dst_count,6.545342,6.486957,0.024774
+Spoofing,payload_entropy,4.745036,4.707652,0.023779
+Spoofing,retransmission_rate,0.202370,0.199214,0.028566
+Spoofing,connection_state_score,0.400295,0.396249,0.022911
+MitM,packet_size_bytes,521.054415,507.041420,0.065781
+MitM,transmission_interval_s,0.488344,0.511588,-0.077875
+MitM,byte_rate_bps,655.515562,656.508876,-0.003455
+MitM,connection_duration_s,57.389371,56.262327,0.035131
+MitM,packet_count,292.674148,287.218935,0.041136
+MitM,latency_s,0.053885,0.056647,-0.082391
+MitM,inbound_outbound_ratio,1.260901,1.250639,0.020543
+MitM,mean_interarrival_ms,493.246854,520.888059,-0.087202
+MitM,std_interarrival_ms,192.104728,197.030759,-0.030477
+MitM,flow_bytes,165219.858353,156016.821499,0.085951
+MitM,packets_per_second,9.552905,9.754782,-0.017273
+MitM,bytes_per_packet,564.976236,549.854522,0.060943
+MitM,failed_auth_count,0.717552,0.718935,-0.001630
+MitM,unique_dst_count,4.779166,4.811637,-0.016830
+MitM,payload_entropy,5.447532,5.400466,0.034080
+MitM,retransmission_rate,0.148832,0.147494,0.014877
+MitM,connection_state_score,0.523928,0.530262,-0.038269
+Injection,packet_size_bytes,621.238532,612.898833,0.039063
+Injection,transmission_interval_s,0.528732,0.540613,-0.040101
+Injection,byte_rate_bps,692.358215,705.642023,-0.048316
+Injection,connection_duration_s,55.148040,54.873541,0.008117
+Injection,packet_count,327.410342,322.918288,0.032361
+Injection,latency_s,0.055505,0.053988,0.044922
+Injection,inbound_outbound_ratio,1.034931,1.018748,0.039611
+Injection,mean_interarrival_ms,534.849123,542.420307,-0.024174
+Injection,std_interarrival_ms,209.682254,209.632582,0.000299
+Injection,flow_bytes,219992.444329,215988.650778,0.031160
+Injection,packets_per_second,12.064972,12.024549,0.002908
+Injection,bytes_per_packet,671.244705,667.452719,0.015096
+Injection,failed_auth_count,2.802335,2.671206,0.077707
+Injection,unique_dst_count,3.993953,3.893969,0.056883
+Injection,payload_entropy,5.858403,5.949784,-0.072879
+Injection,retransmission_rate,0.235213,0.246246,-0.084884
+Injection,connection_state_score,0.586884,0.593052,-0.036275
+Unauthorized access,packet_size_bytes,408.302521,414.196078,-0.025824
+Unauthorized access,transmission_interval_s,0.374454,0.372010,0.008054
+Unauthorized access,byte_rate_bps,542.174370,522.500000,0.062172
+Unauthorized access,connection_duration_s,37.905462,38.215686,-0.009609
+Unauthorized access,packet_count,236.195378,225.284314,0.082347
+Unauthorized access,latency_s,0.045901,0.045569,0.010254
+Unauthorized access,inbound_outbound_ratio,0.836181,0.821387,0.045217
+Unauthorized access,mean_interarrival_ms,380.158515,376.133835,0.012735
+Unauthorized access,std_interarrival_ms,149.457669,146.113627,0.021868
+Unauthorized access,flow_bytes,104190.548109,102761.107843,0.015764
+Unauthorized access,packets_per_second,13.793743,13.238080,0.040585
+Unauthorized access,bytes_per_packet,442.514806,449.891038,-0.028697
+Unauthorized access,failed_auth_count,8.495588,8.352941,0.049637
+Unauthorized access,unique_dst_count,7.044958,7.179412,-0.053821
+Unauthorized access,payload_entropy,4.329939,4.390114,-0.037411
+Unauthorized access,retransmission_rate,0.211359,0.208581,0.025443
+Unauthorized access,connection_state_score,0.311202,0.309514,0.010383
+Data exfiltration,packet_size_bytes,710.931677,708.019324,0.018674
+Data exfiltration,transmission_interval_s,0.673147,0.670048,0.011023
+Data exfiltration,byte_rate_bps,827.391304,831.739130,-0.026987
+Data exfiltration,connection_duration_s,72.774327,72.483092,0.009219
+Data exfiltration,packet_count,409.917184,409.217391,0.006818
+Data exfiltration,latency_s,0.062422,0.061498,0.027090
+Data exfiltration,inbound_outbound_ratio,3.235151,3.274159,-0.030122
+Data exfiltration,mean_interarrival_ms,681.581960,675.422913,0.020064
+Data exfiltration,std_interarrival_ms,265.392959,266.236726,-0.004686
+Data exfiltration,flow_bytes,316318.239959,314715.563285,0.013691
+Data exfiltration,packets_per_second,9.531415,9.412542,0.010168
+Data exfiltration,bytes_per_packet,771.700955,766.734345,0.024438
+Data exfiltration,failed_auth_count,0.901242,0.912077,-0.011130
+Data exfiltration,unique_dst_count,4.010559,4.010628,-0.000040
+Data exfiltration,payload_entropy,6.378938,6.386057,-0.006614
+Data exfiltration,retransmission_rate,0.128315,0.125413,0.034918
+Data exfiltration,connection_state_score,0.676012,0.678620,-0.016183
+Botnet and malware activity,packet_size_bytes,487.383350,496.234390,-0.038016
+Botnet and malware activity,transmission_interval_s,0.290874,0.297695,-0.023297
+Botnet and malware activity,byte_rate_bps,645.570401,638.040346,0.024831
+Botnet and malware activity,connection_duration_s,54.491264,54.332373,0.004709
+Botnet and malware activity,packet_count,301.171634,297.992315,0.023381
+Botnet and malware activity,latency_s,0.057593,0.058482,-0.025574
+Botnet and malware activity,inbound_outbound_ratio,1.693982,1.673387,0.030871
+Botnet and malware activity,mean_interarrival_ms,294.526475,302.065789,-0.024874
+Botnet and malware activity,std_interarrival_ms,115.062112,115.831339,-0.005561
+Botnet and malware activity,flow_bytes,159704.115519,160403.434198,-0.006094
+Botnet and malware activity,packets_per_second,11.449898,11.332355,0.008744
+Botnet and malware activity,bytes_per_packet,528.498001,541.211557,-0.047424
+Botnet and malware activity,failed_auth_count,1.787050,1.928915,-0.103838
+Botnet and malware activity,unique_dst_count,9.978417,9.958694,0.006716
+Botnet and malware activity,payload_entropy,5.549957,5.544504,0.004062
+Botnet and malware activity,retransmission_rate,0.240566,0.240630,-0.000555
+Botnet and malware activity,connection_state_score,0.465396,0.469254,-0.022845

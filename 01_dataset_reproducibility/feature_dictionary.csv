@@ -1,0 +1,31 @@
+column_name,data_type,unit_or_encoding,description
+sample_id,string,unique identifier,Deterministic record identifier
+run_id,integer,1-20,Independent generation-run identifier
+split,string,train/validation/test,Run-grouped predefined subset
+class_label,string,10 classes,Multiclass target label
+binary_label,integer,0 benign; 1 malicious,Binary target label
+packet_size_bytes,integer,bytes,Configured packet-size level
+transmission_interval_s,float,seconds,Configured interval between transmissions
+byte_rate_bps,integer,bytes per second,Configured byte-rate level
+connection_duration_s,integer,seconds,Configured connection-duration level
+packet_count,integer,packets,Configured packet-count level
+latency_s,float,seconds,Configured response-delay level
+src_port,integer,port number,Synthetic source port
+dst_port,integer,port number,Synthetic destination service port
+protocol_tcp,integer,0/1,TCP one-hot indicator
+protocol_udp,integer,0/1,UDP one-hot indicator
+flag_syn,integer,0/1,TCP SYN flag indicator
+flag_ack,integer,0/1,TCP ACK flag indicator
+flag_rst,integer,0/1,TCP RST flag indicator
+flag_psh,integer,0/1,TCP PSH flag indicator
+inbound_outbound_ratio,float,ratio,Ratio of inbound to outbound traffic volume
+mean_interarrival_ms,float,milliseconds,Mean packet interarrival time
+std_interarrival_ms,float,milliseconds,Standard deviation of packet interarrival time
+flow_bytes,integer,bytes,Total bytes associated with the synthetic flow
+packets_per_second,float,packets per second,Packet-rate estimate with bounded generation noise
+bytes_per_packet,float,bytes per packet,Flow bytes divided by packet count
+failed_auth_count,integer,count,Failed authentication events associated with the record
+unique_dst_count,integer,count,Number of unique destinations associated with the record
+payload_entropy,float,bits per byte,Synthetic payload-entropy estimate bounded to 0-8
+retransmission_rate,float,0-1,Synthetic retransmission proportion
+connection_state_score,float,0-1,Synthetic connection-state abnormality score

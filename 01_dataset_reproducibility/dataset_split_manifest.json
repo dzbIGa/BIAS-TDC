@@ -1,0 +1,24 @@
+{
+  "dataset_name": "BIAS_TDC_dataset_v1.0.csv",
+  "total_rows_excluding_header": 176200,
+  "columns": 30,
+  "split_policy": "part1 contains rows 1-88100; part2 contains rows 88101-176200; both include the same header",
+  "parts": [
+    {
+      "filename": "BIAS_TDC_dataset_part1.csv",
+      "rows_excluding_header": 88100,
+      "bytes": 14568896,
+      "sha256": "48cb469f11853a1534722aa110ccda5d5588ad7133abe3b41da41b9314f994a1"
+    },
+    {
+      "filename": "BIAS_TDC_dataset_part2.csv",
+      "rows_excluding_header": 88100,
+      "bytes": 14960931,
+      "sha256": "0a9f8bbb24919412a644d1a071593121b65c1083d8f0b5ed4a3e6cc5cf9ccdec"
+    }
+  ],
+  "reconstructed_filename": "BIAS_TDC_dataset_v1.0.csv",
+  "reconstructed_bytes": 29529392,
+  "reconstructed_sha256": "9c981ed704c75c1b8f0fd7f850b0ca6a2530642ad824957f00caf0423b331660",
+  "maximum_individual_file_limit_bytes": 25000000
+}

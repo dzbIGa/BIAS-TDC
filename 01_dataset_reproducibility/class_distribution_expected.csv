@@ -1,0 +1,12 @@
+class_label,sample_count,share_percent
+Benign,114500,64.983
+DoS,6900,3.916
+DDoS,6850,3.888
+Reconnaissance,6800,3.859
+Spoofing,6900,3.916
+MitM,6750,3.831
+Injection,6850,3.888
+Unauthorized access,6800,3.859
+Data exfiltration,6900,3.916
+Botnet and malware activity,6950,3.944
+TOTAL,176200,100.000
