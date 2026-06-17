@@ -1,0 +1,23 @@
+Dataset component,Description,Sample count or parameter value,"Share of total dataset, %"
+Total samples,Total number of synthesized traffic records,"176,200",100.000
+Total classes,One benign class and nine threat classes,10,—
+Benign,Normal IoT and IIoT communication traffic,"114,500",64.983
+DoS,Denial-of-service traffic,"6,900",3.916
+DDoS,Distributed denial-of-service traffic,"6,850",3.888
+Reconnaissance,Probing and network-scanning traffic,"6,800",3.859
+Spoofing,Address- and identity-spoofing traffic,"6,900",3.916
+MitM,Man-in-the-middle traffic,"6,750",3.831
+Injection,Malicious command- and data-injection traffic,"6,850",3.888
+Unauthorized access,Illegitimate authentication and access attempts,"6,800",3.859
+Data exfiltration,Unauthorized outbound transfer of sensitive data,"6,900",3.916
+Botnet and malware activity,Botnet command-and-control and malware-propagation traffic,"6,950",3.944
+Threat subtotal,Combined records from the nine threat classes,"61,700",35.017
+Feature count,Number of input features per traffic record,25,—
+"Packet size, bytes",Packet-size settings evaluated in the experiments,"200, 540, 800",—
+"Transmission interval, s",Time interval between consecutive transmissions,"0.05, 0.5, 0.9",—
+Transport protocol,Transport-layer protocol,"TCP, UDP",—
+TCP control flags,Binary TCP flag indicators,"SYN, ACK, RST, PSH",—
+"Byte rate, bytes/s",Data transmission rate,"150, 750, 900",—
+"Connection duration, s",Duration of an individual network connection,"10, 50, 100",—
+Packet count,Number of packets within a connection,"100, 300, 470",—
+"Latency, s",Response delay associated with a connection,"0.01, 0.05, 0.1",—

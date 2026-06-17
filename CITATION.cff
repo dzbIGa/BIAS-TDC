@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+title: "BIAS+TDC Complete Reproducibility Package for IoT/IIoT Threat Detection"
+message: "Please cite version 2.2.0 using the version-specific DOI assigned by Zenodo."
+type: dataset
+authors:
+  - family-names: "Wu"
+    given-names: "Wei"
+    affiliation: "School of Internet of Things Engineering, Wuxi Institute of Technology"
+version: "2.2.0"
+date-released: "2026-06-17"
+license: CC-BY-4.0
+repository-code: "https://github.com/dzbIGa/BIAS-TDC"
+identifiers:
+  - type: doi
+    value: "DOI_PENDING_FOR_VERSION_2.2.0"

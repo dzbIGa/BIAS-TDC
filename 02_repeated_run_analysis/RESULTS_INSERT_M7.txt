@@ -1,0 +1,3 @@
+Repeated-run statistical interpretation
+
+Across the 10 independent runs, BIAS+TDC maintained the highest seed-level mean macro-F1 across the 22 evaluated parameter configurations. The paired Wilcoxon signed-rank test confirmed an advantage over BIAS (W = 0, Holm-adjusted p = 0.003906, rank-biserial correlation r_rb = 1.000) and over TDC (W = 0, Holm-adjusted p = 0.003906, r_rb = 1.000). The corresponding mean macro-F1 differences were 0.0179 and 0.0394, respectively. These results show that the performance advantage of the combined model exceeded the variability associated with random initialization.

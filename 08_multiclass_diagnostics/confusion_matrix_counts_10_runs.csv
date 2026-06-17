@@ -1,0 +1,11 @@
+,Benign,Botnet and malware activity,DDoS,Data exfiltration,DoS,Injection,MitM,Reconnaissance,Spoofing,Unauthorized access
+Benign,163274,61,0,1581,604,1650,3481,0,1099,0
+Botnet and malware activity,127,5314,984,329,760,568,269,667,1012,380
+DDoS,0,303,9169,22,480,11,5,206,64,0
+Data exfiltration,237,32,14,9593,108,255,110,0,1,0
+DoS,134,366,766,192,7781,234,155,13,692,17
+Injection,644,154,3,258,171,8173,435,6,195,241
+MitM,2743,359,23,506,669,1471,2943,24,1350,52
+Reconnaissance,4,68,53,0,2,6,0,9930,70,67
+Spoofing,703,935,126,86,1415,431,778,296,5436,144
+Unauthorized access,24,40,0,0,52,250,16,172,86,9560

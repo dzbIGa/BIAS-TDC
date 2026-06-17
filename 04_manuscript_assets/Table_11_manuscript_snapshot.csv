@@ -1,0 +1,7 @@
+Model,Accuracy,Macro-precision,Macro-recall,Macro-F1,MCC
+Linear SVM,0.891,0.745,0.758,0.745,0.807
+Random Forest,0.898,0.807,0.745,0.762,0.814
+Multilayer Perceptron,0.906,0.795,0.778,0.785,0.830
+BIAS,0.865,0.700,0.734,0.709,0.765
+TDC,0.855,0.687,0.736,0.706,0.751
+BIAS+TDC,0.873,0.719,0.753,0.729,0.779

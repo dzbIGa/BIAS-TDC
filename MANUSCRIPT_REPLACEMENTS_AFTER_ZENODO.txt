@@ -1,0 +1,14 @@
+AFTER PUBLISHING ZENODO v2.2.0
+
+Replace every occurrence of:
+version 2.1.0, DOI: 10.5281/zenodo.20726958
+
+with:
+version 2.2.0, DOI: [NEW VERSION-SPECIFIC DOI]
+
+Reference [32]:
+[32] W. Wu, “BIAS+TDC Complete Reproducibility Package for IoT/IIoT Threat Detection,” Version 2.2.0, Zenodo, 2026, doi: [NEW VERSION-SPECIFIC DOI].
+
+Use the complete updated Data Availability statement from DATA_AVAILABILITY_TEMPLATE.txt in both the manuscript and the reviewer-response document.
+
+Do not replace the old v2.1.0 DOI until the v2.2.0 Zenodo draft has been published and the new version-specific DOI is visible on the record page.

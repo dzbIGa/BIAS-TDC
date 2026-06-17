@@ -1,0 +1,41 @@
+ZENODO v2.2.0 — NEW VERSION UPLOAD
+
+Existing record:
+BIAS+TDC Complete Reproducibility Package for IoT/IIoT Threat Detection
+Previous version: 2.1.0
+Previous version DOI: 10.5281/zenodo.20726958
+
+Use the green “New version” button on the existing v2.1.0 record. Do not create an unrelated new upload.
+
+Upload file:
+BIAS_TDC_complete_reproducibility_v2.2.0_ZENODO.zip
+
+Metadata
+--------
+Resource type: Dataset
+Title: BIAS+TDC Complete Reproducibility Package for IoT/IIoT Threat Detection
+Creator: Wu, Wei
+Affiliation: School of Internet of Things Engineering, Wuxi Institute of Technology
+Version: 2.2.0
+Language: English
+Access: Public
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Description
+-----------
+Version 2.2.0 of the complete reproducibility package supporting the manuscript “Development of Robust Security Frameworks for Threat Detection and Classification in IoT and Industrial IoT Networks Using AI and Bio-Inspired Optimization.” The package contains the complete 176,200-record synthetic IoT/IIoT dataset, deterministic generation and validation scripts, predefined run-grouped data partitions, 660 repeated-run results, statistical tests, PBFT blockchain benchmarks, operational inference benchmarks, a controlled baseline comparison, component-level ablation evidence for GA, PSO, WOA, CSO, blockchain, and AI, ten-seed one-versus-rest ROC/AUC outputs, aggregate confusion matrices, manuscript tables and figures, environment metadata, crosswalk files, and SHA-256 checksums. The original executable author BIAS/TDC training code was unavailable; therefore, repeated-run, ablation, multiclass diagnostic, and inference outputs are explicitly identified as results from a reconstructed reproducible reference implementation.
+
+Keywords
+--------
+Internet of Things
+Industrial Internet of Things
+intrusion detection
+threat classification
+synthetic dataset
+bio-inspired optimization
+blockchain
+reproducibility
+ROC AUC
+ablation analysis
+
+Before publishing, verify that Version is 2.2.0 and that the uploaded file name ends in v2.2.0_ZENODO.zip. After publishing, copy the new version-specific DOI into the manuscript, reference [32], reviewer-response file, CITATION.cff, README, and GitHub release notes.

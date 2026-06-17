@@ -1,0 +1,13 @@
+{
+  "python": "3.13.5",
+  "platform": "virtualized x86-64 Linux",
+  "logical_cpus_exposed": 56,
+  "physical_host_processor": "not reported by virtualization layer",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scipy": "1.17.0",
+  "scikit_learn": "1.8.0",
+  "cryptography": "46.0.4",
+  "threadpoolctl": "3.6.0",
+  "openblas": "0.3.30 for inference benchmark, single thread"
+}

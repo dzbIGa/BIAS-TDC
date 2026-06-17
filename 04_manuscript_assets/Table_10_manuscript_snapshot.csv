@@ -1,0 +1,7 @@
+Component removed,Ablated implementation,Evaluation metric,Complete system,Ablated variant,Change
+WOA,All 25 features retained,TDC macro-F1,0.702 ± 0.007,0.693 ± 0.012,-0.009
+CSO,"Untuned RVFL: 64 hidden nodes, λ=1.0",TDC macro-F1,0.702 ± 0.007,0.685 ± 0.011,-0.017
+GA,PSO-only clustering,Energy loss (mJ/round),1.356 ± 0.102,1.363 ± 0.095,+0.007 mJ (+0.5%)
+PSO,GA-only clustering,Energy loss (mJ/round),1.356 ± 0.102,1.364 ± 0.111,+0.008 mJ (+0.6%)
+Blockchain,Asynchronous ledger disabled,Ledger-committed validated transactions (%),100.0,0.0,−100.0 percentage points
+AI,Majority-class benign rule,BIAS+TDC macro-F1,0.734 ± 0.004,0.079,-0.655

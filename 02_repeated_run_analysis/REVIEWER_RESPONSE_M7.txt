@@ -1,0 +1,1 @@
+All configurations were re-evaluated across 10 independent runs, Tables 2–8 were revised to report mean ± standard deviation, and paired Wilcoxon tests with Holm correction and rank-biserial effect sizes were added to verify the reliability of the observed model differences.

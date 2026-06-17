@@ -1,0 +1,106 @@
+{
+  "dataset": "BIAS_TDC_dataset_v1.0(1).csv",
+  "records": 176200,
+  "training_records": 123340,
+  "validation_records": 26431,
+  "testing_records": 26429,
+  "seeds": [
+    2026,
+    2027,
+    2028,
+    2029,
+    2030,
+    2031,
+    2032,
+    2033,
+    2034,
+    2035
+  ],
+  "configurations_per_seed": 22,
+  "models": [
+    "BIAS",
+    "TDC",
+    "BIAS+TDC"
+  ],
+  "raw_result_rows": 660,
+  "feature_ranking": [
+    "unique_dst_count",
+    "failed_auth_count",
+    "connection_state_score",
+    "retransmission_rate",
+    "inbound_outbound_ratio",
+    "flow_bytes",
+    "dst_port",
+    "flag_syn",
+    "packets_per_second",
+    "mean_interarrival_ms",
+    "transmission_interval_s",
+    "std_interarrival_ms",
+    "bytes_per_packet",
+    "packet_size_bytes",
+    "packet_count",
+    "byte_rate_bps",
+    "payload_entropy",
+    "latency_s",
+    "flag_psh",
+    "flag_ack",
+    "connection_duration_s",
+    "protocol_udp",
+    "protocol_tcp",
+    "flag_rst",
+    "src_port"
+  ],
+  "model_specification": {
+    "BIAS": {
+      "type": "recurrent reservoir classifier",
+      "hidden_units": 48,
+      "spectral_radius": 0.72,
+      "input_steps": 5,
+      "ridge_lambda": 3.0
+    },
+    "TDC": {
+      "type": "RVFL",
+      "hidden_units": 96,
+      "activation": "tanh",
+      "ridge_lambda": 3.0
+    },
+    "BIAS+TDC": {
+      "type": "validation-weighted probability fusion",
+      "weight_grid": [
+        0.2,
+        0.25,
+        0.3,
+        0.35,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6,
+        0.65,
+        0.7,
+        0.75,
+        0.8
+      ]
+    }
+  },
+  "statistical_tests": [
+    {
+      "comparison": "BIAS+TDC vs BIAS",
+      "wilcoxon_W": 0.0,
+      "raw_p": 0.001953125,
+      "rank_biserial": 1.0,
+      "mean_difference": 0.01788005392641595,
+      "holm_adjusted_p": 0.00390625
+    },
+    {
+      "comparison": "BIAS+TDC vs TDC",
+      "wilcoxon_W": 0.0,
+      "raw_p": 0.001953125,
+      "rank_biserial": 1.0,
+      "mean_difference": 0.039358545488530794,
+      "holm_adjusted_p": 0.00390625
+    }
+  ],
+  "runtime_seconds": 223.89916896820068,
+  "caveat": "This is a reproducible reference implementation reconstructed from the manuscript because the original training source code was unavailable."
+}

@@ -1,0 +1,19 @@
+{
+  "python_version": "3.13.5",
+  "platform": "Linux-4.4.0-x86_64-with-glibc2.41",
+  "machine": "x86_64",
+  "processor": "",
+  "cryptography_version": "46.0.4",
+  "benchmark_runs_per_configuration": 10,
+  "validator_count": 7,
+  "fault_tolerance": 2,
+  "block_interval_s": 0.5,
+  "consensus": "PBFT software prototype, single-host message-processing benchmark",
+  "cryptographic_primitives": [
+    "ECDH over NIST P-256",
+    "HKDF-SHA256",
+    "AES-256-GCM",
+    "ECDSA over NIST P-256",
+    "SHA-256"
+  ]
+}

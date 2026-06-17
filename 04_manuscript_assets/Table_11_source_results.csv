@@ -1,0 +1,7 @@
+model,accuracy,macro_precision,macro_recall,macro_f1,mcc,provenance
+Linear SVM,0.891,0.745,0.758,0.745,0.807,re-implemented baseline
+Random Forest,0.898,0.807,0.745,0.762,0.814,re-implemented baseline
+Multilayer Perceptron,0.906,0.795,0.778,0.785,0.83,re-implemented baseline
+BIAS,0.865,0.7,0.734,0.709,0.765,"seed-2026, 25 features, reconstructed reference implementation"
+TDC,0.855,0.687,0.736,0.706,0.751,"seed-2026, 25 features, reconstructed reference implementation"
+BIAS+TDC,0.873,0.719,0.753,0.729,0.779,"seed-2026, 25 features, reconstructed reference implementation"
